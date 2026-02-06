@@ -40,7 +40,7 @@ export const getAppDeepLink = (
     | "mission"
     | "callForTender"
     | "actu"
-    | "services"
+    | "service"
     | "financing",
   id: any
 ) => {
@@ -50,7 +50,7 @@ export const getAppDeepLink = (
     return `meet-eka://diffusion_details/${id}`;
   }else if (type === "actu") {
     return `meet-eka://actu_details/${id}`;
-  } else if (type === "services") {
+  } else if (type === "service") {
     return `meet-eka://service_details/${id}`;
   } else if (type === "mission") {
     return `meet-eka://mission_details/${id}`;
