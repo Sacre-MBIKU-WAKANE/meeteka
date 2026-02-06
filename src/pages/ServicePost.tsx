@@ -25,7 +25,7 @@ export function ServicePost() {
 
         if (isMobile) {
           if (post?.type ) {
-            deepLink = getAppDeepLink("services", id);
+            deepLink = getAppDeepLink("service", id);
           } 
           timeOutId = setTimeout(() => {
             if (post?.type ) {
